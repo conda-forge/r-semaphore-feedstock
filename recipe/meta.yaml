@@ -3,7 +3,7 @@
 
 package:
   name: r-semaphore
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 0c3398cdf17d3fca939ebf6b29be80488f884f1b15422a840b0c3bc486c5901c
 
 build:
-  number: 1
+  number: 2
   rpaths:
     - lib/R/lib/
     - lib/
